@@ -65,5 +65,33 @@ i = (char)i;<br/><br/>
 static_cast 용례<br/>
 Ship* pShip = static_cast<Ship*>( pAircraft );<br/><br/>
 static_cast 사용 조건<br/>
-실수형과 정수형, 정수형과 열거형 등. 기본 데이터 타입간의 변환에 사용 가능 .<br/>
-상속관계의 클래스 계층 변환에 사용 가능 .<br/>
+- 실수형과 정수형, 정수형과 열거형 등. 기본 데이터 타입간의 변환에 사용 가능 .<br/>
+- 상속관계의 클래스 계층 변환에 사용 가능 .<br/>
+- 런타임 타입 검사를 하지 않는다.<br/>
+- 다중 상속에서 기본 클래스 간의 타입 변환이 불가능 .<br/>
+- 서로 다른 타입의 포인터 간의 타입 변환은 불가능하지만 ,<br/>
+- void 포인터를 다른 타입의 포인터로 변환하는 것은 가능 .<br/><br/>
+void 포인터를 사용한 포인터 변환 예<br/>
+void* pVoid = &IntValue;<br/>
+char* pChar = static_cast<char*>( pVoid );<br/><br/>
+
+상속관계의 클래스 계층간의 변환 시 자식 클래스 객체에 부모 클래스 객체를 대입할 경우 문제를 일으킬 가능성이 있다.<br/>
+dynamic_cast 를 사용하여 이를 방지할 수 있다.<br/><br/>
+
+<a name='dynamic'>1.2.2.</a> dynamic_cast<br/><br/>
+dynamic_cast용례<br/>
+Ship* pShip = dynamic_cast<Ship*>( pAircraft );<br/><br/>
+dynamic_cast사용 조건<br/>
+- '포인터나 참조자의 타입'을 부모 클래스에서 자식 클래스로 다운 캐스트할 때 사용할 수 있다.<br/>
+- 다중 상속에서 부모 클래스간의 안전한 타입 캐스팅에서 사용할 수 있다.<br/>
+- 상속 관계 안에서만 사용할 수 있다.<br/>
+- 하나 이상의 가상 함수가 있는 경우에만 사용할 수 있다.<br/>
+- 컴파일러의 RTTI 설정이 켜져 있어야 한다.( 즉, 다형성을 사용할 때만 쓸 수 있다. )<br/><br/>
+dynamic_cast는 다음과 같은 형변환에서 발생하는 문제를 잡아낼 수 있다.<br/>
+Aircraft pAir = static_cast<Aircraft*>( pShip );<br/>
+이 형변환은 Aircraft 클래스에 있고 Ship 클래스에 없는 정의로 인해, 혹은 순수가상함수에 의해 런타임 에러를 일으킬 수 있다.<br/>
+하지만 dynamic_cast 는 이를 방지하기 위해, 객체를 조사하고, 문제를 일으킬 가능성이 있다면 객체를 리턴하지 않는다.
+대신 포인터였다면 NULL 값을, 참조자라면 bad_cast 예외를 던진다.<br/><br/>
+이 객체를 조사하는 과정에 의해 static_cast가 dynamic_cast에 비해 두배 이상 빠르다.<br/><br/>
+
+<a name='const'>1.2.3.</a> constcast<br/><br/>
