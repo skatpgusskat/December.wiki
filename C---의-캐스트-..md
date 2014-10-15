@@ -15,7 +15,7 @@ Contents
 &nbsp;&nbsp;&nbsp;&nbsp;<a href='#dynamic'>1.2.2.</a> dynamic_cast<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;<a href='#const'>1.2.3.</a> const_cast<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;<a href='#reinterpret'>1.2.4.</a> reinterpret_cast<br/>
-<br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/>
 
 <a name='개요'>1.</a> 개요<br/><br/>
 형변환(캐스트)은 아주 흔하게 발생한다.<br/><br/>
