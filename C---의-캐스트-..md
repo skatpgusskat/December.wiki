@@ -12,9 +12,9 @@ Contents
 &nbsp;&nbsp;<a href='#명시'>1.2.</a> 명시적 캐스트<br/>
 
 &nbsp;&nbsp;&nbsp;&nbsp;<a href='#static'>1.2.1.</a> static_cast<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;<a href='#reinterpret'>1.2.2.</a> reinterpret_cast<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href='#dynamic'>1.2.2.</a> dynamic_cast<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;<a href='#const'>1.2.3.</a> const_cast<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;<a href='#dynamic'>1.2.4.</a> dynamic_cast<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href='#reinterpret'>1.2.4.</a> reinterpret_cast<br/>
 <br/><br/><br/><br/><br/><br/><br/><br/>
 
 <a name='개요'>1.</a> 개요<br/><br/>
@@ -92,6 +92,25 @@ Aircraft pAir = static_cast<Aircraft*>( pShip );<br/>
 이 형변환은 Aircraft 클래스에 있고 Ship 클래스에 없는 정의로 인해, 혹은 순수가상함수에 의해 런타임 에러를 일으킬 수 있다.<br/>
 하지만 dynamic_cast 는 이를 방지하기 위해, 객체를 조사하고, 문제를 일으킬 가능성이 있다면 객체를 리턴하지 않는다.
 대신 포인터였다면 NULL 값을, 참조자라면 bad_cast 예외를 던진다.<br/><br/>
+결론적으로 dynamic_cast는 다형성을 포함한 상속관계에서 형변환을 할 때 발생할 수 있는 문제를 방지하기 위해 사용한다고 볼 수 있다.<br/>
 이 객체를 조사하는 과정에 의해 static_cast가 dynamic_cast에 비해 두배 이상 빠르다.<br/><br/>
 
-<a name='const'>1.2.3.</a> constcast<br/><br/>
+<a name='const'>1.2.3.</a> const_cast<br/><br/>
+const_cast용례<br/>
+const int* pConstInt = new int(10);<br/>
+int* pInt = const_cast(pConstInt);<br/>
+*pInt = 200;<br/>
+이 경우 pConstInt 의 상수성이 제거되면서 pInt 로 포인터가 복사된다. pInt 에는 상수성이 없으므로 포인터의 대상값을 아무런 문제없이 변경할 수 있다.<br/><br/>
+const CSample* pSample = new CSample;<br/>
+CSample* pSample1 = const_cast<CSample*>( pSample ); <br/>
+pSample1->m = 10;<br/>
+위의 코드에서 처럼 상수 목적으로 생성된 CSample 객체가 필요에 의해 변수 목적(pSample1->m = 10)으로 사용되는 경우 이것을 일단 변수 객체 포인터로 변환해야 한다.<br/><br/>
+주의사항<br/>
+const int ConstInt = 10;<br/>
+int* pInt = const_cast<int*>( &ConstInt );<br/>
+*pInt = 200;<br/>
+이 경우 문제를 일으킬 가능성이 있다. 상수 객체의 상수성을 제거해서 상수성이 없는 값을 복사하여 사용하는 것은 가능하지만, 캐스팅된 상수 객체 자체의 내용을 바꿀수는 없다.<br/><br/>
+
+출처
+http://prostars.tistory.com/53
+http://javawoo.tistory.com/40
