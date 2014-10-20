@@ -1,1 +1,1 @@
-http://www.slideshare.net/ASTERIA_DOME/c-template-study
+ 
