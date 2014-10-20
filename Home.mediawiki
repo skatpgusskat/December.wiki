@@ -5,9 +5,3 @@
 **[[TODO-이번주 해야 할 일들!]]
 **[https://github.com/skatpgusskat/December/raw/master/Document/%EA%B2%8C%EC%9E%84_%EA%B8%B0%ED%9A%8D%EC%84%9C.docx 컨셉 기획서]
 
-
-TODO : 
-
-1. 팀 및 개인별 출사표 정리 - 팀 룰, 역할분담, 깃 주소
-2. 스터디 저널 - 스터디 했던 내용 요약
-3. 게임 컨셉 기획 내용 - 플레이 시나리오 포함, 다음주 수업시간에 발표!
