@@ -22,7 +22,7 @@
   </tr>
   <tr>
     <td>개인</td>
-    <td>Technique 확실히 익히기</br>끙끙 앓지 말고 솔직하게 얘기하기</td>
+    <td>Technique 확실히 익히기<br>끙끙 앓지 말고 솔직하게 얘기하기</td>
   </tr>
   <tr>
     <td>팀원</td>
