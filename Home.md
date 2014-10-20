@@ -1,4 +1,9 @@
-Welcome to the December wiki!
+2014년 3학기 게임개발경험 프로젝트 December팀 깃허브 위키입니다.
+
+*목차
+**[[스터디]]
+**[[TODO 이번주 해야 할 일들!]]
+**[[컨셉 기획서]]
 
 
 TODO : 
