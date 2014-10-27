@@ -5,4 +5,4 @@
 **[[캐스팅]]
 **[[Template, STL]]
 * 2주차
-**[http://www.slideshare.net/thtjdhdj10/shadow-on-2-d-graphics/ Shadow On 2D Graphics]
+**[http://www.slideshare.net/thtjdhdj10/shadow-on-2-d-graphics-40771102/ Shadow On 2D Graphics]
