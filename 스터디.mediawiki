@@ -4,4 +4,4 @@
 **[[싱글톤 패턴]]
 **[[캐스팅]]
 **[[Template, STL]]
-**[[Shadow On 2D Graphics]]
+**[[http://www.slideshare.net/thtjdhdj10/shadow-on-2-d-graphics|Shadow On 2D Graphics]]
