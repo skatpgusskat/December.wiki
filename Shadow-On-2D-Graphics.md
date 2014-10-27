@@ -1,1 +1,0 @@
-http://www.slideshare.net/thtjdhdj10/shadow-on-2-d-graphics
