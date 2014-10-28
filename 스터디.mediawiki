@@ -6,3 +6,4 @@
 **[[Template, STL]]
 * 2주차
 **[http://www.slideshare.net/thtjdhdj10/shadow-on-2-d-graphics-40771102/ Shadow On 2D Graphics]
+**[http://www.slideshare.net/YoungHaKim2/introduction-to-cocos2dx/ Introduction to Cocos2d]
