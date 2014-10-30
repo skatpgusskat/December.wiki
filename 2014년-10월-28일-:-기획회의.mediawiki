@@ -1,5 +1,5 @@
 ===시장에 있는 전략 게임 분석===
-* [https://github.com/skatpgusskat/December/blob/master/Document/%EC%95%84%EB%A5%B4%EC%B9%B4%EC%8A%A4%ED%86%A4%203%EC%A3%BC%EC%B0%A8%20%ED%9A%8C%EC%9D%98.xlsx 엑셀 링크]
+* [https://github.com/skatpgusskat/December/blob/master/Document/%EC%95%84%EB%A5%B4%EC%B9%B4%EC%8A%A4%ED%86%A4%203%EC%A3%BC%EC%B0%A8%20%ED%9A%8C%EC%9D%98.xlsx?raw=true 엑셀 링크]
 ** 차후 아르카스톤 항목도 작성할 것
 
 ===게임이 재미없는 이유 분석하고 재미 요소 발굴하기===
