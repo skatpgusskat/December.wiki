@@ -27,20 +27,20 @@
      virtual ~Component(){};
  }
 
-class Leaf : public Component 
+ class Leaf : public Component 
  {
    public:
-    explicit Leaf(int val) : value_(val) 
-    {
-    }
-    void list() const 
-    {
-       cout << "   " << value_ << "\n";
-    }
+     explicit Leaf(int val) : value_(val) 
+     {
+     }
+     void list() const 
+     {
+        cout << "   " << value_ << "\n";
+     }
    private:
-    int value_;
+     int value_;
  };
- 
+
  class Composite : public Component 
  {
    public:
