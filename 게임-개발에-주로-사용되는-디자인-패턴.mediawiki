@@ -7,13 +7,14 @@
 
 *구조
 **component
-**:객체들에게 동일한 인터페이스를 제공하기 위한 상위 Class이다.
-**:모든 객체들이 반드시 가져야 하는 기본 기능은 순수 가상 함수로 구현하여 component를 상속받은 객체 내에서 이를 구현하게 한다
-**leaf
-**:기본 객체를 의미한다
-**composite
-**:구성 객체를 의미한다
+**:객체들에게 동일한 인터페이스를 제공하기 위한 상위 클래스이다.
+**:leaf와 composite는 component를 상속받으며 해당 메소드 중 연관된 메소드만 재정의한다
+**:모든 객체들이 반드시 가져야 하는 기본 기능은 순수 가상 메소드로 구현하여 component를 상속받은 객체 내에서 이를 구현하게 한다
+**leaf(개별 객체)
+**:클래스의 기본이 되는 개개의 객체를 의미한다.
+**composite(복합 개체)
+**:기본이 되는 여러 개의 개별 객체를 하나로 모아 구성한 복합 객체를 의미한다
 
-자료출처
+===자료 출처===
 #[http://ko.wikipedia.org/wiki/%EC%BB%B4%ED%8F%AC%EC%A7%80%ED%8A%B8_%ED%8C%A8%ED%84%B4 컴포지트 패턴-위키백과]
-#[http://stackcanary.com/?p=225 Cloudrain's Cool World~!!]
+#[http://stackcanary.com/?p=225 컴포지트패턴, 복합패턴 (Composite Pattern)-Cloudrain's Cool World~!!]
