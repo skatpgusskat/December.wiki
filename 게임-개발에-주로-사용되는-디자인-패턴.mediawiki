@@ -53,8 +53,7 @@
      void list() const
      {
         cout << id_ << ":" << "\n";
-        for (vector<Component*>::const_iterator it = table_.begin(); 
-         it != table_.end(); ++it)
+        for (vector<Component*>::const_iterator it = table_.begin(); it != table_.end(); ++it)
         {
            (*it)->list();
         }
