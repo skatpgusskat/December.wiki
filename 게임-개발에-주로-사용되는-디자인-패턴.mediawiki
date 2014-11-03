@@ -11,7 +11,7 @@
 *leaf(개별 객체)
 *:클래스의 기본이 되는 개개의 객체를 의미한다.
 *composite(복합 개체)
-*:기본이 되는 여러 개의 개별 객체를 하나로 모아 구성한 복합 객체를 의미한다
+*:기본이 되는 여러 개의 개별 객체를 하나로 모아 구성한 복합 객체를 의미한다, 복합 객체는 내부에 개별 객체를 추가/삭제하기 위한 메소드를 추가로 보유한다
 
 ===컴포지트 패턴/설계===
 #객체의 구성 및 상하위 체계를 파악한다
@@ -22,45 +22,49 @@
  class Component
  {
    public:
+     // Component 클래스에서는 추상 함수를 통해 객체들에게 동일한 인터페이스를 제공함
      virtual void list() const = 0;
      virtual ~Component(){};
  }
 
+ // Component를 상속받는 Leaf(개별 객체) 생성
  class Leaf : public Component 
  {
    public:
-     explicit Leaf(int val) : value_(val) 
+     Leaf(int val) : m_value(val) 
      {
      }
      void list() const 
      {
-        cout << "   " << value_ << "\n";
+        cout << "   " << m_value << "\n";
      }
    private:
-     int value_;
+     int m_Value;
  };
 
+ // Component를 상속받는 복합 객체 생성
  class Composite : public Component 
  {
    public:
-     explicit Composite(string id) : id_(id) 
+     Composite(string id) : m_Id(id) 
      {
      }
+     // 복합 객체는 내부에 개별 객체를 추가/삭제하는 메소드를 추가로 가진다
      void add(Component *obj)
      {
-        table_.push_back(obj);
+        m_Table.push_back(obj);
      }
      void list() const
      {
-        cout << id_ << ":" << "\n";
-        for (vector<Component*>::const_iterator it = table_.begin(); it != table_.end(); ++it)
+        cout << m_Id << ":" << "\n";
+        for (vector<Component*>::const_iterator it = m_Table.begin(); it != m_Table.end(); ++it)
         {
            (*it)->list();
         }
      }
    private:
-     vector <Component*> table_;
-     string id_;
+     vector <Component*> m_Table; // 복합 객체는 내부에 개별 객체의 포인터를 가지고 있다.
+     string m_Id;
  };
 
 ==CBD(Component Base Development)==
@@ -93,6 +97,7 @@
     virtual void AddObserver(Observer* input) = 0;
  }
 
+ // 용도에 따라 Observer를 상속받는 옵저버 클래스를 생성한다
  class Graph : public Observer{
   public:
     virtual void Update(int data){
@@ -107,6 +112,8 @@
     int m_data;
  }
 
+ // Subject를 상속받아 개별적인 이벤트를 발생시키는 주체 클래스를 생성한다
+ // 내부에 옵저버를 추가/삭제하고 옵저버에게 이벤트 발생을 알리는 메소드를 가진다
  class Data : public Subject{
   public:
     virtual void NotifyObserver(){
@@ -122,7 +129,7 @@
       m_data = data;
     }
   private:
-    vector<Opserver*> ovserverList;
+    vector<Opserver*> ovserverList; //<내부에 옵저버의 포인터를 가진다.
     int m_data;
  }
 
