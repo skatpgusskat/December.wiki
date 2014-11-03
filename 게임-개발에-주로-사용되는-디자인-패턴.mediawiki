@@ -133,3 +133,5 @@
 #[http://stackcanary.com/?p=225 컴포지트패턴, 복합패턴 (Composite Pattern)-Cloudrain's Cool World~!!]
 #[http://dsmoon.tistory.com/entry/COMPOSITE-%ED%8C%A8%ED%84%B4 Composite패턴-Clean corder]
 #[http://tiboy.tistory.com/entry/Composite-Pattern-%EC%BB%B4%ED%8F%AC%EC%A7%80%ED%8A%B8-%ED%8C%A8%ED%84%B4 [디자인패턴/Composite Pattern] 컴포지트 패턴-SoftWare]
+#[http://ko.wikipedia.org/wiki/%EC%98%B5%EC%84%9C%EB%B2%84_%ED%8C%A8%ED%84%B4 옵서버 패턴-위키백과]
+#[http://smallorbit.tistory.com/12 Observer Pattern 옵저버 패턴-SMALL ORBIT]
