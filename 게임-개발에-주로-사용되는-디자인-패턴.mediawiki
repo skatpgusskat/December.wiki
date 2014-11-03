@@ -65,28 +65,6 @@
      string id_;
  };
 
- int main()
- {
-    Leaf num0(0);
-    Leaf num1(1);
-    Leaf num2(2);
-    Leaf num3(3);
-    Leaf num4(4);
-    Composite container1("Container 1");
-    Composite container2("Container 2");
- 
-    container1.add(&num0);
-    container1.add(&num1);
- 
-    container2.add(&num2);
-    container2.add(&num3);
-    container2.add(&num4);
- 
-    container1.add(&container2);
-    container1.list();
-    return 0;
- }
-
 ==자료 출처==
 #[http://ko.wikipedia.org/wiki/%EC%BB%B4%ED%8F%AC%EC%A7%80%ED%8A%B8_%ED%8C%A8%ED%84%B4 컴포지트 패턴-위키백과]
 #[http://stackcanary.com/?p=225 컴포지트패턴, 복합패턴 (Composite Pattern)-Cloudrain's Cool World~!!]
