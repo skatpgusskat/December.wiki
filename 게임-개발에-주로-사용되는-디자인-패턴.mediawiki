@@ -27,7 +27,7 @@
      virtual ~Component(){};
  }
 
- class Leaf : public Component 
+class Leaf : public Component 
  {
    public:
     explicit Leaf(int val) : value_(val) 
