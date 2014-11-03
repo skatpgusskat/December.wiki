@@ -9,3 +9,5 @@
 **[http://www.slideshare.net/YoungHaKim2/introduction-to-cocos2dx/ Introduction to Cocos2d]
 * 3주차
 **[http://www.slideshare.net/sehyeonnam9/hexagrid-draw-by-nhn-next-seo-dong-yu HexaGrid]
+* 4주차
+**[[게임 개발에 주로 사용되는 디자인 패턴]]
