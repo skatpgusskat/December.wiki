@@ -11,3 +11,5 @@
 **[http://www.slideshare.net/sehyeonnam9/hexagrid-draw-by-nhn-next-seo-dong-yu HexaGrid]
 **[[게임 개발에 주로 사용되는 디자인 패턴]]
 **[http://www.slideshare.net/YoungHaKim2/game-design-patterns-visitor-state-fsm-pattern 게임 개발 디자인 패턴 2]
+* 4주차
+**Json
