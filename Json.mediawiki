@@ -80,6 +80,7 @@
  }
 
 *데이터 읽기
+ 
  void ReadJson(std::string data)
  {
  	Json::Value root;
