@@ -53,6 +53,7 @@
         // 이렇게 해도 된다
  	vec[1] = professor2;
   
+        // 만들어진 벡터는 이렇게 root에 추가해주자
  	root["NHN NEXT"]["professor"] = vec;
  	root["NHN NEXT"]["student"]["num"] = 200;
  	root["NHN NEXT"]["student"]["state"] = "죽어있음";
