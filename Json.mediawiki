@@ -99,7 +99,8 @@
  	std::cout << "professor list" << std::endl;
  	std::cout << "1. " << root["NHN NEXT"]["professor"][0]["name"].asCString() << std::endl;
  	std::cout << "2. " << root["NHN NEXT"]["professor"][1]["name"].asCString() << std::endl;
-        // asCString : 값을 문자열 리터럴로 변환한다(배열이나 오브젝트에 잘못 쓰면 뻑남 ^ㅅ^)
+        // asCString : 값을 문자열 리터럴로 변환한다
+        // 배열이나 오브젝트에 잘못 쓰면 뻑난다 ^ㅅ^
  }
 
 *출력
