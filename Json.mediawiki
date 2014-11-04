@@ -44,7 +44,7 @@
         // append 함수로 값을 집어넣을 수 있다
  	professor1["name"].append("구승모");
  	professor1["property"].append("잘생김");
-        // 대입 연산자도 사용 가능함  
+        // append 함수 대신 대입 연산자도 사용 가능함  
  	professor2["name"] = "박민근";
  	professor2["property"] = "이쁜 여친";
   
