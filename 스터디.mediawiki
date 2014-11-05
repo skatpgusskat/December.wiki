@@ -13,4 +13,4 @@
 **[http://www.slideshare.net/YoungHaKim2/game-design-patterns-visitor-state-fsm-pattern 게임 개발 디자인 패턴 2]
 * 4주차
 **[[Json의 이해와 활용]]
-**[[https://trello.com/c/DRfwAZPp/1-define #define self study]]
+**[https://trello.com/c/DRfwAZPp/1-define #define self study]
