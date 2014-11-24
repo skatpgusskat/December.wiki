@@ -14,3 +14,5 @@
 * 4주차
 **[[Json의 이해와 활용]]
 **[https://trello.com/c/DRfwAZPp/1-define #define self study]
+* 5주차
+**[http://www.slideshare.net/thtjdhdj10/what-is-pragma-pack What is #pragma pack()?]
